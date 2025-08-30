@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EmoTunes - Emotion Based Music Recommender</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+</head>
+<body>
+  <!-- 3D Solar System Background -->
+  <div id="solar-system-bg">
+    <div class="sun"></div>
+    <div class="orbit orbit1"><div class="planet planet1"></div></div>
+    <div class="orbit orbit2"><div class="planet planet2"></div></div>
+    <div class="orbit orbit3"><div class="planet planet3"></div></div>
+    <div class="orbit orbit4"><div class="planet planet4"></div></div>
+    <div class="stars"></div>
+  </div>
+
+  <div class="landing-wrapper glass enhanced-ui">
+    <header>
+      <h1><i class="fas fa-meteor"></i> EmoTunes</h1>
+      <p class="subtitle">AI-Based Emotion Music Suggestions (Hindi & Punjabi)</p>
+    </header>
+    <main>
+      <div class="camera-frame">
+        <video id="video" autoplay muted playsinline></video>
+        <canvas id="canvas"></canvas>
+      </div>
+      <div class="controls">
+        <button id="startBtn" class="btn"><i class="fas fa-video"></i> Start Camera</button>
+        <button id="captureBtn" class="btn" disabled><i class="fas fa-camera"></i> Capture Emotion</button>
+        <button id="resetBtn" class="btn" disabled><i class="fas fa-redo"></i> Reset</button>
+      </div>
+      <section id="result-box" class="result-box"></section>
+      <section id="songs-section" class="songs-section"></section>
+    </main>
+  </div>
+
+  <footer class="footer glass">
+    <p>Designed & Managed by Om | &copy; 2025 EmoTunes. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
